@@ -177,7 +177,10 @@ Useful information to fly our aircrafts:
 # See Also
 
 - [xplane-flight-simulator tag on GitHub](https://github.com/topics/xplane-flight-simulator)
+- [devleaks' X-Plane starred repositories](https://github.com/stars/devleaks/lists/x-plane)
 
+I use GitHub stars as a bookmark tool to remember repositories of interest (per categories).
+So repositories starred X-Plane are X-Plane related, but not necessarily very interesting.
 
 Numerous contributors of above projects often share more work on their GitHub account.
 Feel free to explore those gems.
@@ -186,4 +189,4 @@ Missing a project you like? Added a new open source application or plugin?
 Submit a PR.
 
 
-Last updated Mar 2026
+Last updated Dec 2026
